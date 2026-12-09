@@ -16,9 +16,10 @@ I build full-stack applications with C#, ASP.NET Core, Angular, and SQL Server. 
 | --- | --- |
 | Languages | C#, TypeScript, Python, JavaScript |
 | Backend | .NET / ASP.NET Core, Entity Framework Core, Dapper, MediatR, FluentValidation, REST APIs |
-| Frontend | Angular, Angular Material, Bootstrap, Tailwind CSS |
+| Frontend | Angular, Angular Material, Bootstrap, Tailwind CSS, HTML, CSS |
 | Data & search | SQL Server, Redis, OpenSearch, Chroma, BM25, kNN / vector search |
 | AI engineering | LangChain, LangGraph, MCP, RAG, embeddings, Ollama, OpenRouter |
+| Integrations | Cloudinary, Stripe.js |
 | Other tools | Docker Compose, SignalR, Swagger / OpenAPI, Git, GitHub |
 
 ## Featured projects
